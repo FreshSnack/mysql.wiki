@@ -27,3 +27,7 @@ cmd登录mysql cient查看乱码<br/>
 ```
 
 
+修改mysql编码
+修改%MYSQL_HOME%/my.ini文件<br/>
+或者```set character_set_client=utf8,set character_set_database=utf8```<br/>
+修改表编码 ```alter table table_name character set utf8```<br/>
