@@ -53,3 +53,11 @@ cmd登录mysql cient查看乱码<br/>
 修改字段编码
 ```ALTER TABLE <表名> MODIFY COLUMN <字段名> <字段类型> CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;```<br/>
 例：```ALTER TABLE comment MODIFY COLUMN content VARCHAR(512) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;```<br/>
+
+连接MYSQL
+```
+spring.datasource.url=jdbc:mysql://localhost/spring_boot?useUnicode=true&characterEncoding=UTF-8
+spring.datasource.username=root
+spring.datasource.password=123456
+spring.datasource.driver-class-name=com.mysql.jdbc.Driver
+```
