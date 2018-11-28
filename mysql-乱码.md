@@ -31,3 +31,25 @@ cmd登录mysql cient查看乱码<br/>
 修改%MYSQL_HOME%/my.ini文件<br/>
 或者```set character_set_client=utf8,set character_set_database=utf8```<br/>
 修改表编码 ```alter table table_name character set utf8```<br/>
+
+**查看编码**
+查看数据库编码。<br>
+```show variables like '%char%';```<br/>
+查看表编码
+```show create table <表名>;```<br/>
+
+例：```show create table user;```<br/>
+查看字段编码
+```show full columns from <表名>;```<br/>
+
+例： ```show full column from user;```<br/>
+**修改编码格式**
+修改数据库编码格式
+```alter database <数据库名> character set utf8mb4;```<br/>
+例：```alter database db_user character set utf8mb4;```<br/>
+修改表编码
+```alter table <表名> character set utf8mb4;```<br/>
+例：```alter table user character set utf8mb4;```<br/>
+修改字段编码
+```ALTER TABLE <表名> MODIFY COLUMN <字段名> <字段类型> CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;```<br/>
+例：```ALTER TABLE comment MODIFY COLUMN content VARCHAR(512) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;```<br/>
