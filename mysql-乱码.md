@@ -56,7 +56,7 @@ cmd登录mysql cient查看乱码<br/>
 
 连接MYSQL
 ```
-spring.datasource.url=jdbc:mysql://localhost/spring_boot?useUnicode=true&characterEncoding=UTF-8
+spring.datasource.url=jdbc:mysql://localhost/spring_boot?useUnicode=true&characterEncoding=utf8
 spring.datasource.username=root
 spring.datasource.password=123456
 spring.datasource.driver-class-name=com.mysql.jdbc.Driver
